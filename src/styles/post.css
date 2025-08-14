@@ -1,0 +1,44 @@
+/*
+ * Styles specific to individual posts.
+ */
+
+.post {
+  padding: 1rem;
+}
+
+.post-header {
+  align-items: flex-start;
+}
+
+.post-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: #ececec;
+  color: #6a6a6a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.post-avatar.placeholder {
+  background-color: #ececec;
+}
+
+.post-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.post-author-info .author-name {
+  font-weight: 600;
+}
+
+.post-content p {
+  margin: 0;
+  white-space: pre-wrap;
+}

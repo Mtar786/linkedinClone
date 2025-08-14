@@ -1,0 +1,71 @@
+/*
+ * Styles specific to the sidebar component.
+ */
+
+.sidebar {
+  width: 260px;
+  flex-shrink: 0;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+}
+
+.profile-card .avatar-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar-placeholder {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ececec;
+  color: #6a6a6a;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.name {
+  font-size: 1.125rem;
+  margin: 0;
+  text-align: center;
+}
+
+.headline {
+  font-size: 0.875rem;
+  text-align: center;
+  margin: 0.25rem 0;
+}
+
+.bio {
+  font-size: 0.75rem;
+  text-align: center;
+}
+
+.widget-card ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+  margin: 0;
+}
+
+.widget-card li {
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  color: #4b4b4b;
+}

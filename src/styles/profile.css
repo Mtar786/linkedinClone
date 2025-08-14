@@ -1,0 +1,26 @@
+/*
+ * Styles specific to the profile page.
+ */
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-gap: 1rem;
+}
+
+.input {
+  width: 100%;
+  border: 1px solid #d0d0d0;
+  border-radius: 0.25rem;
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #0a66c2;
+}
+
+.posts-section .card {
+  margin-bottom: 1rem;
+}
